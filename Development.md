@@ -5,7 +5,7 @@ Recommended using [Visual Studio Code](https://code.visualstudio.com/) for devel
 ```
 git checkout dev
 ```
-2. From VS Code command command palette, type "Reopen" and choose "Dev Containers: Reopen in Containers" option
+2. From VS Code command palette, type "Reopen" and choose "Dev Containers: Reopen in Containers" option
 
   ![Dev Container option](image/reopen-in-container-option.png)
 
