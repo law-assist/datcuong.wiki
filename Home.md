@@ -21,8 +21,3 @@ git clone https://github.com/law-assist/DACN-242.git --recurse-submodules
 You can also clone the children repos independently. However, you have to recreate each development environment and setup a database manually.
 
 Check the development guideline on each submodule repo for more infomation.
-
-## Convention
-- `docker-compose.yml` file in `main` branch must be for deployment, while on `dev` branch is for dev container.
-- Submodules' branch on `main` must be their respective stable branch (i.e `main` or `master`). Therefore, don't commit any change in submodule folder directly to parent repo, including checkout to other branch.
-    * Don't change any thing in submodule directly from the parent repo. Instead, go to that submodule and commit change to its respective repo (follow its own development guideline)
