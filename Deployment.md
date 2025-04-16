@@ -19,23 +19,23 @@ cat docker-compose.yml
 sudo nano .env
 ```
 
-#### BE
+1. **BE**
 
-**MONGODB_URI**: Uri connect to the database contain the database name
+    **MONGODB_URI**: Uri connect to the database contain the database name
 
-**AI_HOST**: AI service running host
+    **AI_HOST**: AI service running host
 
-**JWT_SECRET**: Secret string when generating jwt token
+    **JWT_SECRET**: Secret string when generating jwt token
 
-#### FE
+2. **FE**
 
-**NEXTAUTH_URL**: Web client call web server for authentication
+    **NEXTAUTH_URL**: Web client call web server for authentication
 
-**NEXT_SERVER_API_HOST**: Web server call BE API server
+    **NEXT_SERVER_API_HOST**: Web server call BE API server
 
-**NEXT_PUBLIC_API_HOST**: Web client call BE API server
+    **NEXT_PUBLIC_API_HOST**: Web client call BE API server
 
-**API_HOST**: Is like the NEXT_PUBLIC_API_HOST, when NEXT_PUBLIC_API_HOST is inaccessible
+    **API_HOST**: Is like the NEXT_PUBLIC_API_HOST, when NEXT_PUBLIC_API_HOST is inaccessible
 
 ### Pull and deploy images
 
@@ -84,7 +84,7 @@ sudo docker compose up
 
 ## Note
 
-### Port:
+1. Port:
 
     fe port: 29000
 
@@ -92,7 +92,7 @@ sudo docker compose up
 
     ai port: 29002
 
-### Expect host
+2. Expect host
 
     fe host: https://pl.thuanle.me
 
