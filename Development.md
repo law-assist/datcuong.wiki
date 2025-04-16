@@ -7,7 +7,7 @@ git checkout dev
 ```
 2. From VS Code command command palette, type "Reopen" and choose "Dev Containers: Reopen in Containers" option
 
-  ![Dev Container option](https://github.com/law-assist/DACN-242.wiki/blob/d803da877484f14a8a9afe6ff8f824f1e372f339/image/reopen-in-container-option.png)
+  ![Dev Container option](image/reopen-in-container-option.png)
 
 3. Choose "DACN-242 backend dev environment" option (You could choose frontend options first, the order is not important). Each option is a dev container for a submodule of the project
 
